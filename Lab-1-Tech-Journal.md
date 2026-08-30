@@ -50,5 +50,19 @@ apprenly all I need to do to connect my windows vm to the internet was to ping 8
 
 Just tried pinging 8.8.8.8 again and all packets were lost because all four timed out. Im pretty sure everything is a DNS problem.
 
+After watching the DNS video for this weeks reading, I believe that my problem is my Resolver is not doing its job. In pfsense in the DNS Resolver settings Im going to turn on DNS Query Forwarding and see if that fixes the problem.
+
+Pinging 8.8.8.8 still works, Still getting the message that ping request could not find host google.com
+
+In the DNS Server Settings in the General setup section of pfsense, allow DNS server list to be overridden by DHCP/PPP on WAN or remote OpenVPN server is turned on so Im going to turn that off an see what happens.
+
+Pinging 8.8.8.8 still works, pinging google works now too, so does pinging champlain.edu and FBI.gov
+
+I closed my powershell and reopened it to get a clean window and now no ping attempts work on any target
+
+I just checked the pfsense DNS Resolver menu and I had to approve some changes, everything is working again.
+
+I closed and opened powershell it stopped working again.
+
 
 
