@@ -46,7 +46,7 @@ lets try setting up a local admin and see if anything changes.
 
 Password is the same as the other admin account
 
-apprenly all I need to do to connect my windows vm to the internet was to ping 8.8.8.8 for the standard four time during which the first two pings timed out but the other two made it. But it cant ping websites by name.
+Apparently all I need to do to connect my windows vm to the internet was to ping 8.8.8.8 for the standard four time during which the first two pings timed out but the other two made it. But it cant ping websites by name.
 
 Just tried pinging 8.8.8.8 again and all packets were lost because all four timed out. Im pretty sure everything is a DNS problem.
 
@@ -63,6 +63,10 @@ I closed my powershell and reopened it to get a clean window and now no ping att
 I just checked the pfsense DNS Resolver menu and I had to approve some changes, everything is working again.
 
 I closed and opened powershell it stopped working again.
+
+So pinging is working again after I opened a tab in Microsoft Edge and searched champlain.edu which worked and the pings worked after that.
+
+I have encountered no further problems and everything seems to be working finally.
 
 
 
