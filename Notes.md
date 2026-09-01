@@ -19,3 +19,6 @@ Important objects: Users, Computers
 **Flow of DNS:**
 
 Resolving Name Server > The Root Name Servers > Top Level Domain Name Server aka COM Name Server > Authoritative Name Server
+
+
+FQDN: Fully Qualified Domain Name
