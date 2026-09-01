@@ -1,4 +1,4 @@
-new box creation things:
+**new box creation things:**
 
 Cable
 
@@ -9,12 +9,13 @@ local account
 local admin
 
 
-Microsoft foundations:
+**Microsoft foundations:**
 
 Objects: Made of class and attributes. 
 
 Important objects: Users, Computers
 
 
-Flow of DNS:
+**Flow of DNS:**
+
 Resolving Name Server > The Root Name Servers > Top Level Domain Name Server aka COM Name Server > Authoritative Name Server
