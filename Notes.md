@@ -8,6 +8,9 @@ local account
 
 local admin
 
+ip config
+
+DNS entry
 
 **Microsoft foundations:**
 
