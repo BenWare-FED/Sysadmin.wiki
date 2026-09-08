@@ -3,3 +3,11 @@ ad01 network device is set to bridge SYS01034 which is my LAN, the model is Inte
 The default password for the admin account for ad01 vm is not working.
 
 The password was the one from last year, I have updated to the password from this year.
+
+Ip address is configured via the settings > network > Ethernet menu. Network discoverability is turned on.
+
+In order to change the domain of the computer, the menu is in settings > about > Rename this PC (advanced).
+
+Somewhere I made an error so now my firewall name is fw01.benjamin.bejamin.local instead of fw01-benjamin.benjamin.local. Oops
+
+This lab went much smoother than the first one with the only serious problem being the default password for the ad machine not being updated from last year's password but that problem was solved and everything worked as intended after that.
