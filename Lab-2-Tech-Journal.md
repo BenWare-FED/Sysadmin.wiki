@@ -8,6 +8,6 @@ Ip address is configured via the settings > network > Ethernet menu. Network dis
 
 In order to change the domain of the computer, the menu is in settings > about > Rename this PC (advanced).
 
-Somewhere I made an error so now my firewall name is fw01.benjamin.bejamin.local instead of fw01-benjamin.benjamin.local. Oops
+Somewhere I made an error so now my firewall name is fw01.benjamin.benjamin.local instead of fw01-benjamin.benjamin.local. Oops
 
 This lab went much smoother than the first one with the only serious problem being the default password for the ad machine not being updated from last year's password but that problem was solved and everything worked as intended after that.
