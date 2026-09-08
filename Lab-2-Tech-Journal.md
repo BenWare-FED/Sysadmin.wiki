@@ -12,4 +12,4 @@ Somewhere I made an error so now my firewall name is fw01.benjamin.benjamin.loca
 
 This lab went much smoother than the first one with the only serious problem being the default password for the ad machine not being updated from last year's password but that problem was solved and everything worked as intended after that.
 
-I have already turned the lab in and while double checking everything to fix problems I'm having with Module 2, I discovered that I just hadnt added fw01-benjamin to the dns forward lookup zone. Oops.
+I have already turned the lab in and while double checking everything to fix problems I'm having with Module 2, I discovered that I just hadnt added fw01-benjamin to the dns forward lookup zone. Oops. fw01-benjamin is now pingable via wks01
