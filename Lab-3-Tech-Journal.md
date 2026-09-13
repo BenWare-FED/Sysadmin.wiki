@@ -16,6 +16,7 @@ NOTE: In order to become a root user sign into champuser and then type "sudo -i"
 
 Hostname has been changed
 
+A and PTR added for dhcp01-benjamin to the DNS. Test time
 User benjamin has been added with the current default password
 
 Success in all parts of user creation.
