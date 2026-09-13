@@ -4,6 +4,8 @@ Allows for remote connections via commandline/terminal
 
 Typically uses port 22
 
+Lab work:
+
 Bridge of DHCP01 set to SYS01034 which is my LAN, model is Intel E1000, MAC is BC:24:11:3F:9C:9E.
 
 Account on rocky vm is champuser
