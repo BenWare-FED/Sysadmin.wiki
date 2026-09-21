@@ -1,9 +1,11 @@
+useradd username - adds user
+
 groupadd groupname - adds a new group to the system
 
 usermod -aG groupname username - adds a user to a group
 
 chgrp groupname /directory - changes the group applied to a directory
 
-chmod g+[options] /directory - add permissions that a group assigned to a directory has, r for read, w for write, and x for execute
+chmod g+[options] /directory - add permissions that a group assigned to a directory has. Options: r for read, w for write, and x for execute
 
-chmod o-[options] /directory - remove permissions from the other category for a specified directory, r for read, w for write, and x for execute
+chmod o-[options] /directory - remove permissions from the other category for a specified directory. Options: r for read, w for write, and x for execute
