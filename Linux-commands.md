@@ -1,0 +1,5 @@
+chgrp groupname /directory - changes the group applied to a directory
+
+chmod g+[options] /directory - add permissions that a group assigned to a directory has, r for read, w for write, and x for execute
+
+chmod o-[options] /directory - remove permissions from the other category for a specified directory, r for read, w for write, and x for execute
