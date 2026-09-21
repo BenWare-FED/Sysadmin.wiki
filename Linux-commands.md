@@ -1,3 +1,7 @@
+groupadd groupname - adds a new group to the system
+
+usermod -aG groupname username - adds a user to a group
+
 chgrp groupname /directory - changes the group applied to a directory
 
 chmod g+[options] /directory - add permissions that a group assigned to a directory has, r for read, w for write, and x for execute
