@@ -25,3 +25,7 @@ Resolving Name Server > The Root Name Servers > Top Level Domain Name Server aka
 
 
 FQDN: Fully Qualified Domain Name
+
+### **New stuff** 
+
+UNC: Universal Naming Convention, uses smb, default port is 445, tcp
