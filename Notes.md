@@ -28,4 +28,4 @@ FQDN: Fully Qualified Domain Name
 
 ### **New stuff** 
 
-UNC: Universal Naming Convention, uses smb, default port is 445, tcp
+UNC: Universal Naming Convention, uses smb(Server Messager Block), default port is 445, tcp
