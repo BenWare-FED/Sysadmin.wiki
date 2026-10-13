@@ -29,3 +29,13 @@ FQDN: Fully Qualified Domain Name
 ### **New stuff** 
 
 UNC: Universal Naming Convention, uses smb(Server Messager Block), default port is 445, tcp
+
+DORA: Discover, Offer, Respond, Acknowledge
+
+### **Linux**
+
+Realm = Domain
+
+/var/www/html/index.html -> web root directory
+
+ 
