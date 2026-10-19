@@ -11,3 +11,5 @@ Putting the domain name after @ in all capitol letters solved the problem. [Refe
 Also needed to install adcli
 
 [Web server install instructions](https://github.com/BenWare-FED/Sysadmin/wiki/Apache-Installation-on-Rocky-OS)
+
+[Linux domain joining instructions](https://github.com/BenWare-FED/Sysadmin/wiki/Linux-Domain-Joining)
