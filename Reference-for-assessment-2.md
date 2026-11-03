@@ -1,3 +1,5 @@
+https://www.cmsimple.org/en/
+
 If wget is failing to resolve, add nameserver 8.8.8.8 and nameserver 8.8.4.4 on their own lines to /etc/resolv.conf
 
 things to install using sudo yum install (thing) -y
