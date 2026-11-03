@@ -18,3 +18,5 @@ mysql
 
 [ProcessWire install instructions](https://github.com/joyofpw/how-to-install-processwire)
 
+[Might need this](https://dev.mysql.com/doc/mysql-yum-repo-quick-guide/en/#repo-qg-yum-fresh-install)
+
