@@ -16,3 +16,5 @@ mysql
 
 [mod rewrite troubleshooting](https://www.linuxcompatible.org/story/how-to-enable-modrewrite-for-apache-in-rocky-linux-8-or-alma-linux-8/)
 
+[ProcessWire install instructions](https://github.com/joyofpw/how-to-install-processwire)
+
