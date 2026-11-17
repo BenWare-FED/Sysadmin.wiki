@@ -1,4 +1,4 @@
-On ad01 find Internet Explorer enhanced security configuratio and disable it for admins
+On ad01 find Internet Explorer enhanced security configuration and disable it for admins
 
 ssh from ad01 to the linux machine using ssh benjamin@10.0.5.3
 
